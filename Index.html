@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome | Our Community</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  background: #080b14;
+  color: white;
+  overflow: hidden;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: #6945ff;
+  filter: blur(180px);
+  opacity: .35;
+  top: -150px;
+  left: -100px;
+}
+
+body::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: #00c8ff;
+  filter: blur(180px);
+  opacity: .2;
+  bottom: -150px;
+  right: -100px;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 55px 35px;
+  width: 90%;
+  max-width: 550px;
+  background: rgba(255,255,255,.045);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 25px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 80px #0008;
+  animation: appear 1s ease;
+}
+
+.logo {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.tag {
+  color: #a78bfa;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 43px;
+  margin: 18px 0;
+}
+
+h1 span {
+  background: linear-gradient(90deg,#9b7aff,#32d5ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+p {
+  color: #a7aec0;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.button {
+  display: inline-block;
+  padding: 15px 32px;
+  border-radius: 12px;
+  background: linear-gradient(90deg,#7654ff,#328cff);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px #7654ff66;
+}
+
+.footer {
+  margin-top: 35px;
+  font-size: 12px;
+  color: #646d82;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="logo">✦</div>
+
+  <div class="tag">WELCOME TO OUR COMMUNITY</div>
+
+  <h1>Welcome <span>Home.</span></h1>
+
+  <p>
+    Schön, dass du hier bist!
+    Entdecke unsere Community, lerne neue Leute kennen
+    und werde Teil unserer Community.
+  </p>
+
+  <a class="button"
+     href="https://discord.gg/DEININVITE">
+     Join Our Discord →
+  </a>
+
+  <div class="footer">
+    © 2026 OUR COMMUNITY · ALL RIGHTS RESERVED
+  </div>
+</div>
+
+</body>
+</html>
